@@ -5,7 +5,7 @@ import { Stats } from "@/components/Stats";     // 👈 New Import
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Trexx Digital",
+  title: "About Us | Gexxo Digital",
   description: "Learn about our history and mission.",
 };
 

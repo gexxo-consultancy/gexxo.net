@@ -24,7 +24,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const { locale } = params;
 
   return {
-    title: `Trexx Digital | ${locale === "es" ? "Inicio" : "Home"}`,
+    title: `Gexxo Digital | ${locale === "es" ? "Inicio" : "Home"}`,
     description: "High-performance digital agency based in Spain.",
   };
 }
@@ -33,7 +33,7 @@ export default async function RootLayout(props: Props) {
   const params = await props.params;
   const { locale } = params;
 
-  if (!routing.locales.includes(locale as any)) {
+  if (!routing.locales.includes(locale as (typeof routing.locales)[number])) {
     notFound();
   }
 

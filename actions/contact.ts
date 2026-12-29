@@ -47,10 +47,10 @@ export async function sendContactEmail(prevState: ContactState, formData: FormDa
   try {
     const { name, email, message } = validatedFields.data;
 
-    // ✅ THE HANDSHAKE: Sending via your verified trexx.es domain
+    // ✅ THE HANDSHAKE: Sending via your verified gexxo.net domain
     const { error } = await resend.emails.send({
-      from: "Trexx Digital <notifications@trexx.es>", 
-      to: "info@trexx.es",                             
+      from: "Gexxo Digital <notifications@gexxo.net>", 
+      to: "info@gexxo.net",                             
       replyTo: email,                                  
       subject: `New Lead: ${name}`,
       text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,

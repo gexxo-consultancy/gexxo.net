@@ -66,7 +66,7 @@ export function Navbar() {
           <div className="relative h-6 w-6 xl:h-8 xl:w-8">
             <Image 
               src="/logo.svg" 
-              alt="Trexx Logo" 
+              alt="Gexxo Logo" 
               fill 
               className="object-contain"
               priority // Loads instantly

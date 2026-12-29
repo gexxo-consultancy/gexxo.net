@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/ContactForm";
 import { ContactInfo } from "@/components/ContactInfo"; // 👈 New Import
 
 export const metadata = {
-  title: "Contact | Trexx Digital",
+  title: "Contact | Gexxo Digital",
   description: "Get in touch with us.",
 };
 

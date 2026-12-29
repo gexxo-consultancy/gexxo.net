@@ -5,7 +5,7 @@ import { Pricing } from "@/components/Pricing"; // 👈 New Import
 import { ServicesCTA } from "@/components/ServicesCTA";
 
 export const metadata = {
-  title: "Services | Trexx Digital",
+  title: "Services | Gexxo Digital",
   description: "Enterprise infrastructure solutions.",
 };
 

@@ -1,10 +1,10 @@
 export type SiteConfig = typeof siteConfig;
 
 export const siteConfig = {
-  name: "Trexx Digital",
+  name: "Gexxo Digital",
   description: "High-performance digital agency based in Spain.",
   // ADD THESE TWO LINES HERE
-  email: "info@trexx.es",
+  email: "info@gexxo.net",
   phone: "+34 961 336 135",
   navItems: [
     { label: "projects", href: "/projects" },

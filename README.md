@@ -1,4 +1,4 @@
-# Trexx Digital | Master Template v2.0
+# GEXXO Digital | Master Template v2.0
 
 > **Architecture:** Next.js 16 (App Router) + Tailwind CSS v4 + next-intl (i18n)
 > **Status:** Production Ready
@@ -58,4 +58,4 @@ Project Structure
 /i18n              # Routing Logic
 proxy.ts           # Middleware for Locale Redirection
 
-Maintained by Trexx Digital Architects
+Maintained by Gexxo Digital Architects

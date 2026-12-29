@@ -4,7 +4,7 @@ import { CaseStudies } from "@/components/CaseStudies";
 import { ProjectsCTA } from "@/components/ProjectsCTA"; // 👈 New Import
 
 export const metadata = {
-  title: "Projects | Trexx Digital",
+  title: "Projects | Gexxo Digital",
   description: "View our portfolio.",
 };
 

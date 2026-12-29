@@ -16,7 +16,7 @@
   },
   "Footer": {
     "brand_description": "Agencia digital de alto rendimiento con sede en España.",
-    "about": "Sobre Trexx",
+    "about": "Sobre Gexxo",
     "legal": {
       "privacy": "Política de Privacidad",
       "terms": "Términos de Servicio"
@@ -70,7 +70,7 @@
       "message": "Detalles del Proyecto",
       "submit": "Solicitar Consultoría",
       "sending": "Conectando...",
-      "success": "Solicitud recibida. Trexx Digital te contactará pronto."
+      "success": "Solicitud recibida. Gexxo Digital te contactará pronto."
     }
   },
   "Index": {
